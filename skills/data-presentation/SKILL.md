@@ -20,8 +20,14 @@ Use the user's story and evidence to decide what to show before choosing a layou
 3. Find a matching layout in the personal variations and the full Slideworks library. Search by the job of the slide, inspect thumbnails, and confirm the amount of text, number of categories, chart type and reading order. Use the linked template source and original slide number. Offer one useful alternative for important pages when it changes how the message lands.
 4. Tie charts back to verified data. Carry the time horizon, cohort, metric definition, units and source with the figure. When a number appears in multiple places, check the figures agree with the same underlying records. Place long derivations and parameters in the appendix when that helps the main story.
 
+## Use additional templates
+
+Use a supplied template for the current job, or index it in the permanent library when asked. Set one visual style for the deck from the existing PPTX or the user's chosen reference. For a new deck with several references, choose the most suitable style for the brief. Match layouts from other sources to that style's typography, palette, spacing and footer.
+
 ## Produce and check
 
 Use `ppt-master` when available for its matching native-edit or authoring workflow, and the presentation tools available in the current environment to build and render. When editing an existing slide, preserve its layout, theme, charts and notes wherever the request permits. Prefer editable data charts and tables. Use screenshots for actual interfaces, with legible crops.
+
+For finished slides, default to a native editable `.pptx`. When working in a live editor, export the final PowerPoint file and verify that its key objects are still editable. Follow the user's format when they specify something different.
 
 Verify the main conclusions, chart labels and data against the source. Render the final deck and check for overflow, legibility and unnecessary changes. For a script, match the actual slide order, label slide numbers, and adjust length to the user's time target. [The Forecasting case](references/forecasting-case.md) shows how this looked on a real project.

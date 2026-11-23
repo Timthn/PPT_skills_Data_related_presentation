@@ -34,6 +34,8 @@ python skills/data-presentation/scripts/pptx_library.py search "comparison group
 
 Open the returned JPEG sheet and find the slide number printed under the thumbnail. For a closer view, open that exact slide in the editable source. Compare two or three candidates against the content shape and how much room the labels need. A strong result should be readable with the user's actual chart and audience language.
 
+For a one-off reference, inspect the supplied template directly. To borrow layouts across decks, choose the target style first. Reuse each suitable composition with the target typography, colors, spacing, chart conventions and footer.
+
 ## Maintain the library
 
 When adding a deck, put the original next to the two supplied decks in `assets`, add an ID and file entry to `library-sources.json`, and annotate useful pages in `layout-hints.json`. Keep the filename and version aligned to the slide numbers. The index builder reads real slide order from the OOXML package.
