@@ -1,0 +1,4 @@
+.catalog-build/
+__pycache__/
+*.py[cod]
+~$*.pptx

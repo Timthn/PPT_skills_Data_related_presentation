@@ -1,0 +1,476 @@
+{
+  "slideworks": {
+    "1": {
+      "title": "Business case cover",
+      "tags": [
+        "cover",
+        "title",
+        "opening"
+      ],
+      "use": "Start a formal deck with a short title and subtitle."
+    },
+    "29": {
+      "title": "Project purpose and audience",
+      "tags": [
+        "problem",
+        "objective",
+        "audience",
+        "benefits",
+        "business case"
+      ],
+      "use": "Organize several planning questions or benefits in rows."
+    },
+    "32": {
+      "title": "Compare candidate sources and choose one",
+      "tags": [
+        "source selection",
+        "options",
+        "comparison",
+        "criteria",
+        "recommendation"
+      ],
+      "use": "Show three options and the reason for the preferred one."
+    },
+    "93": {
+      "title": "Figure with interpretation and KPIs",
+      "tags": [
+        "plot",
+        "chart",
+        "distribution",
+        "scatter",
+        "line",
+        "diagnostics",
+        "metric"
+      ],
+      "use": "Use a large evidence area with a short interpretation and a few summary numbers."
+    },
+    "101": {
+      "title": "Project timeline and milestones",
+      "tags": [
+        "timeline",
+        "milestones",
+        "phases",
+        "roadmap",
+        "journey",
+        "sequence"
+      ],
+      "use": "Show how a project advanced through phases and what each phase delivered."
+    },
+    "110": {
+      "title": "Parallel phases and outcomes",
+      "tags": [
+        "workflow",
+        "process",
+        "pipeline",
+        "stages",
+        "outcomes"
+      ],
+      "use": "Compare phase activities with their outcomes in a compact process view."
+    },
+    "119": {
+      "title": "Two metrics with a highlighted decision",
+      "tags": [
+        "scatter",
+        "two metrics",
+        "tradeoffs",
+        "accuracy",
+        "stability",
+        "decision"
+      ],
+      "use": "Compare two outcomes at once and explain which point matters."
+    },
+    "141": {
+      "title": "Grouped evidence with a reading guide",
+      "tags": [
+        "grouped bars",
+        "comparison",
+        "benchmark",
+        "segments",
+        "categories",
+        "chart",
+        "results"
+      ],
+      "use": "Reserve a large chart area for grouped comparisons and a small area for the takeaway."
+    }
+  },
+  "forecasting": {
+    "1": {
+      "title": "Opening with a real forecast example",
+      "tags": [
+        "cover",
+        "opening",
+        "hero",
+        "example"
+      ],
+      "use": "Introduce the topic with one representative visual."
+    },
+    "2": {
+      "title": "Business problem and practical benefits",
+      "tags": [
+        "business case",
+        "background",
+        "benefits",
+        "problem",
+        "audience"
+      ],
+      "use": "Explain who needs the work and the decisions it supports.",
+      "original_slide": 29
+    },
+    "3": {
+      "title": "Research timeline with measurable milestones",
+      "tags": [
+        "timeline",
+        "milestones",
+        "phases",
+        "roadmap",
+        "journey",
+        "sequence"
+      ],
+      "use": "Pair each phase with one result the audience can remember.",
+      "original_slide": 101
+    },
+    "4": {
+      "title": "Data collection and traceability",
+      "tags": [
+        "data collection",
+        "source",
+        "workflow",
+        "pipeline",
+        "traceability"
+      ],
+      "use": "Show how data moves from business systems into usable project assets."
+    },
+    "5": {
+      "title": "Data source selection",
+      "tags": [
+        "source selection",
+        "options",
+        "comparison",
+        "criteria",
+        "recommendation"
+      ],
+      "use": "Compare intended use, coverage, and constraints before naming a source.",
+      "original_slide": 32
+    },
+    "6": {
+      "title": "Two site groups and the evidence for the split",
+      "tags": [
+        "segments",
+        "classification",
+        "time series",
+        "seasonality",
+        "paired plots"
+      ],
+      "use": "Use paired traces to explain how groups were created."
+    },
+    "7": {
+      "title": "Cleaning pipeline with outcomes",
+      "tags": [
+        "workflow",
+        "process",
+        "pipeline",
+        "stages",
+        "cleaning",
+        "outcomes"
+      ],
+      "use": "Organize preparation into phase, operation, and measurable outcome.",
+      "original_slide": 110
+    },
+    "8": {
+      "title": "Before and after a data edit",
+      "tags": [
+        "before after",
+        "audit",
+        "data cleaning",
+        "paired plots",
+        "anomaly"
+      ],
+      "use": "Show two narrow examples with changes explicitly marked."
+    },
+    "9": {
+      "title": "Baseline method and worked example",
+      "tags": [
+        "baseline",
+        "method",
+        "formula",
+        "calculation",
+        "worked example",
+        "table"
+      ],
+      "use": "Explain a reference method with one concrete calculation."
+    },
+    "10": {
+      "title": "Model adjustment and why it is needed",
+      "tags": [
+        "formula",
+        "method",
+        "model",
+        "comparison",
+        "adjustment"
+      ],
+      "use": "Connect a model choice to a specific problem and illustrate its practical effect."
+    },
+    "11": {
+      "title": "Model components and enabled inputs",
+      "tags": [
+        "components",
+        "method",
+        "formula",
+        "architecture",
+        "table"
+      ],
+      "use": "Show what each component can do and what this experiment used."
+    },
+    "12": {
+      "title": "Search space and measured computation",
+      "tags": [
+        "grid search",
+        "hyperparameters",
+        "configurations",
+        "validation",
+        "fit counts",
+        "table"
+      ],
+      "use": "Move a detailed search space into a table with a single measured cost takeaway."
+    },
+    "13": {
+      "title": "Training, validation and test periods",
+      "tags": [
+        "evaluation design",
+        "timeline",
+        "training",
+        "validation",
+        "holdout",
+        "date"
+      ],
+      "use": "Show which data belong to each stage and how results become comparable."
+    },
+    "14": {
+      "title": "Metric definition and one worked calculation",
+      "tags": [
+        "metric",
+        "calculation",
+        "worked example",
+        "method",
+        "percentage points",
+        "table"
+      ],
+      "use": "Give readers the aggregation order and a number they can reproduce."
+    },
+    "15": {
+      "title": "Ranked performance with summary metrics",
+      "tags": [
+        "ranked scatter",
+        "distribution",
+        "diagnostics",
+        "tail",
+        "KPI"
+      ],
+      "use": "Show every case and annotate the mean, dispersion, and high-error count.",
+      "original_slide": 93
+    },
+    "16": {
+      "title": "Ranked performance variation for a winning model",
+      "tags": [
+        "ranked scatter",
+        "distribution",
+        "diagnostics",
+        "tail",
+        "KPI"
+      ],
+      "use": "Reuse the same layout for a second comparable series.",
+      "original_slide": 93
+    },
+    "17": {
+      "title": "Ranked performance variation for a third model",
+      "tags": [
+        "ranked scatter",
+        "distribution",
+        "diagnostics",
+        "tail",
+        "KPI"
+      ],
+      "use": "Reuse the same layout for a third comparable series.",
+      "original_slide": 93
+    },
+    "18": {
+      "title": "Accuracy and stability on two axes",
+      "tags": [
+        "scatter",
+        "two metrics",
+        "tradeoffs",
+        "accuracy",
+        "stability",
+        "decision"
+      ],
+      "use": "Compare methods on both average performance and variation.",
+      "original_slide": 119
+    },
+    "19": {
+      "title": "Grouped comparison with improvement arrows",
+      "tags": [
+        "grouped bars",
+        "comparison",
+        "benchmark",
+        "segments",
+        "categories",
+        "chart",
+        "results"
+      ],
+      "use": "Compare overall and subgroup results and label the change against a benchmark.",
+      "original_slide": 141
+    },
+    "20": {
+      "title": "Grouped comparison with a second metric",
+      "tags": [
+        "grouped bars",
+        "comparison",
+        "stability",
+        "variability",
+        "segments",
+        "chart"
+      ],
+      "use": "Reuse the same groups and style for a distinct metric.",
+      "original_slide": 141
+    },
+    "21": {
+      "title": "Distributions with tails and counts",
+      "tags": [
+        "boxplot",
+        "distribution",
+        "cohort",
+        "tail",
+        "outlier",
+        "threshold"
+      ],
+      "use": "Keep the spread visible and label how many cases sit beyond the plotted range."
+    },
+    "22": {
+      "title": "Matched distribution layout for a second group",
+      "tags": [
+        "boxplot",
+        "distribution",
+        "cohort",
+        "tail",
+        "outlier",
+        "threshold"
+      ],
+      "use": "Repeat a distribution layout across comparable groups."
+    },
+    "23": {
+      "title": "Eligibility screen and sample counts",
+      "tags": [
+        "funnel",
+        "screening",
+        "eligibility",
+        "criteria",
+        "counts",
+        "filter"
+      ],
+      "use": "Show the number retained at each decision step and identify candidates for a pilot."
+    },
+    "24": {
+      "title": "Good case with paired charts",
+      "tags": [
+        "good bad cases",
+        "case comparison",
+        "paired plots",
+        "actual vs forecast",
+        "example",
+        "time series"
+      ],
+      "use": "Use shared daily and monthly views to show what the method captured."
+    },
+    "25": {
+      "title": "Missed case with paired charts",
+      "tags": [
+        "good bad cases",
+        "case comparison",
+        "paired plots",
+        "failure",
+        "example",
+        "time series"
+      ],
+      "use": "Keep the good-case view and show where assumptions broke down."
+    },
+    "26": {
+      "title": "Excluded case with a change in regime",
+      "tags": [
+        "exclusion",
+        "case study",
+        "historical context",
+        "change point",
+        "timeline",
+        "example"
+      ],
+      "use": "Mark a visible shift and explain why older data were unsuitable."
+    },
+    "27": {
+      "title": "Consistent score across horizons",
+      "tags": [
+        "horizon",
+        "line chart",
+        "window",
+        "model comparison",
+        "small multiples"
+      ],
+      "use": "Show how the same forecast and metric behave across different prefixes."
+    },
+    "28": {
+      "title": "Window-total comparison after separate tuning",
+      "tags": [
+        "horizon",
+        "line chart",
+        "window",
+        "model comparison",
+        "small multiples",
+        "tuning"
+      ],
+      "use": "Compare cumulative errors by horizon with explicit axis units and scoring rules.",
+      "original_slide": 141
+    },
+    "29": {
+      "title": "Recommendations and next decision",
+      "tags": [
+        "conclusion",
+        "recommendations",
+        "next steps",
+        "decision",
+        "implications"
+      ],
+      "use": "Turn technical findings into practical use conditions and a next step."
+    },
+    "30": {
+      "title": "Product workflow with two screenshots",
+      "tags": [
+        "prototype",
+        "demo",
+        "screenshots",
+        "product",
+        "workflow",
+        "step"
+      ],
+      "use": "Show how the audience would use the work in two concrete steps."
+    },
+    "32": {
+      "title": "Research appendix divider",
+      "tags": [
+        "section divider",
+        "appendix",
+        "navigation"
+      ],
+      "use": "Bring readers from the primary story to methodological evidence."
+    },
+    "39": {
+      "title": "Parameter and worked-error detail",
+      "tags": [
+        "appendix",
+        "parameters",
+        "table",
+        "worked example",
+        "calculation"
+      ],
+      "use": "Keep configuration details and a checked worked example together."
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Presentation"
+  short_description: "Plan, match layouts, and build evidence-based decks"
+  default_prompt: "Use $data-presentation to turn my materials into a clear data presentation."
