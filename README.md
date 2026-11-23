@@ -26,6 +26,7 @@ Skill 會在開頭把尚未提供的材料和必要限制一起問清楚。只�
 | [43 頁 Forecasting 最終版](skills/data-presentation/assets/forecasting-final-variations.pptx) | Tim 改過的變體和完整案例，包括頁腳、好壞案例與研究附錄。 |
 | [搜尋索引](skills/data-presentation/assets/catalog.json) 與 [縮圖庫](skills/data-presentation/assets/previews) | 每頁有來源和原頁碼，加上版型線索。從候選頁預覽後再選。 |
 | [常用頁型](skills/data-presentation/references/template-library.md) | 快速找出這次最常用的原始頁和改版。 |
+| [圖表怎麼選](skills/data-presentation/references/plot-decisions.md) | 從要回答的問題選圖，檢查不同圖的指標、區間、尺度和案例是否能一起比較。 |
 
 查候選頁可用 Python 3，搜尋本身只用標準函式庫：
 

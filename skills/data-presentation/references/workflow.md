@@ -24,6 +24,8 @@ Use the user's sequence as the basis. A rough recording may naturally become pro
 
 ## Pick the right evidence and visual
 
+Use [the plot decision guide](plot-decisions.md) when the story depends on choosing or comparing figures. Its examples link to the original layouts.
+
 - Use a timeline when sequence matters, grouped bars for one outcome across categories, a scatter plot for two measured dimensions, and paired views when cases should be compared directly.
 - Use native tables for exact lookups, worked calculations and parameters. Show a small example in the story if it explains the result, and give the full table a home in the appendix if useful.
 - Use actual interface screenshots for product workflows. Keep enough context to orient the audience and crop for legibility.

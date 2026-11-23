@@ -18,7 +18,7 @@ Use the user's story and evidence to decide what to show before choosing a layou
 1. State the audience's question or decision and the result the presentation should lead to.
 2. Sketch the sequence and what each page should establish. Give every key page a takeaway, supporting source and a visual that can show the evidence. Retain the user's reasoning and replace repetitive description with clearer structure.
 3. Find a matching layout in the personal variations and the full Slideworks library. Search by the job of the slide, inspect thumbnails, and confirm the amount of text, number of categories, chart type and reading order. Use the linked template source and original slide number. Offer one useful alternative for important pages when it changes how the message lands.
-4. Tie charts back to verified data. Carry the time horizon, cohort, metric definition, units and source with the figure. When a number appears in multiple places, check the figures agree with the same underlying records. Place long derivations and parameters in the appendix when that helps the main story.
+4. Tie charts back to verified data. Carry the time horizon, cohort, metric definition, units and source with the figure. When a number appears in multiple places, check the figures agree with the same underlying records. Use [plot decisions](references/plot-decisions.md) for metric comparisons, distributions, time windows and real cases. Place long derivations and parameters in the appendix when that helps the main story.
 
 ## Use additional templates
 
