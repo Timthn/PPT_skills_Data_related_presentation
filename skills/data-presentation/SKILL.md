@@ -7,6 +7,10 @@ description: Turn a presentation recording, script, page-by-page guide, existing
 
 Use the user's story and evidence to decide what to show before choosing a layout. [The workflow guide](references/workflow.md) gives examples for different inputs. [The template library](references/template-library.md) links the full 303-page original deck, the 43-page personal deck, and the searchable index.
 
+## Apply Tim’s presentation style
+
+When Tim asks for his template or leaves the look open, use [Tim’s presentation style](references/tim-presentation-style.md). Match the actual Forecasting layout and chapter footer, follow his spoken sequence and timing, and keep tested candidates, benchmarks, and model estimates visibly distinct when a deck uses them. Apply any visual directions Tim gives for the current deck.
+
 ## Understand the request
 
 - Collect missing inputs in one opening prompt when useful. Ask if the user has a recording or transcript, speaker script, detailed per-slide guide, or existing deck. In the same message ask about relevant data, code, analysis exports, screenshots and references, plus audience, time or page count if they matter. Use existing attachments and conversation context. Start with partial material when the request allows it.
@@ -31,3 +35,4 @@ Use `ppt-master` when available for its matching native-edit or authoring workfl
 For finished slides, default to a native editable `.pptx`. When working in a live editor, export the final PowerPoint file and verify that its key objects are still editable. Follow the user's format when they specify something different.
 
 Verify the main conclusions, chart labels and data against the source. Render the final deck and check for overflow, legibility and unnecessary changes. For a script, match the actual slide order, label slide numbers, and adjust length to the user's time target. [The Forecasting case](references/forecasting-case.md) shows how this looked on a real project.
+
